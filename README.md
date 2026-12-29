@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Muneeb
 
-<!--
-**immuneeb64/immuneeb64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI/ML and full-stack developer building practical applications with Python, NLP, and JavaScript.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Voice Todo PWA](https://github.com/immuneeb64/voice-todo-pwa)** - A voice-controlled to-do app built as a progressive web application.
+- **[Fake News Detection](https://github.com/immuneeb64/Fake-News-Detection-Project)** - A machine learning and NLP project with a [deployed Hugging Face demo](https://huggingface.co/spaces/immuneeb64/Fake-News-Detection).
+- **[AI Maze Runner](https://github.com/immuneeb64/AI-Maze-Runner)** - An AI project exploring search algorithms and maze-solving.
+- **[NLP Project](https://github.com/immuneeb64/NLP_Project)** - Natural language processing experiments and machine learning workflows.
+- **[Personal Portfolio](https://immuneeb64.github.io)** - My developer portfolio and project showcase.
+
+## Tech
+
+`Python` `JavaScript` `React` `HTML` `CSS` `Machine Learning` `NLP` `Data Analysis`
+
+## Connect
+
+- Portfolio: https://immuneeb64.github.io
+- GitHub: https://github.com/immuneeb64
