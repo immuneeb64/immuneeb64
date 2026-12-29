@@ -1,33 +1,32 @@
-# Muneeb Iqbal
+<div align="center">
+  <h1>Muneeb</h1>
+  <p><strong>Python · JavaScript · AI/ML · Web</strong></p>
+  <p>
+    <a href="https://github.com/immuneeb64/immuneeb64.github.io">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/immuneeb64?tab=repositories">Browse my repositories</a>
+  </p>
+</div>
 
-**AI & Backend Developer · Python · PyTorch · TensorFlow · LLMs · RAG · Computer Vision**
+---
 
-I build end-to-end intelligent systems, from language and vision model workflows to backend APIs and database integrations. I care about making AI systems useful, reliable, and well tested.
+## Featured projects
 
-[LinkedIn](https://www.linkedin.com/in/immuneeb64) · [Portfolio](https://immuneeb64.github.io)
+| Project | Built with / demo |
+| --- | --- |
+| [Voice Todo PWA](https://github.com/immuneeb64/voice-todo-pwa) | React, JavaScript · [Live app](https://voice-todo-pwa.vercel.app) |
+| [Fake News Detection](https://github.com/immuneeb64/Fake-News-Detection-Project) | Python, Jupyter Notebook · [Hugging Face demo](https://huggingface.co/spaces/immuneeb64/Fake-News-Detection) |
+| [AI Maze Runner](https://github.com/immuneeb64/AI-Maze-Runner) | Python |
+| [NLP Project](https://github.com/immuneeb64/NLP_Project) | Python |
+| [MBTI Analyzer](https://github.com/immuneeb64/MBTI-Analyzer) | Jupyter Notebook |
+| [Satellite Image Analysis for Deforestation Monitoring](https://github.com/immuneeb64/Satellite-Image-Analysis-for-Deforestation-Monitoring) | Jupyter Notebook |
 
-## Experience
+## Languages in my repositories
 
-- **Artificial Intelligence Intern — Cinnova Technologies** · Lahore · Dec 2026–Present
-- **AI & Data Science Intern — Software Productivity Strategists (SPS)** · Jul–Sep 2025
-  - Built and deployed a conversational assistant on IBM watsonx, including dialog-flow logic and intent-classification architecture.
-- **Forward Learner — McKinsey & Company** · Oct–Dec 2026
-  - Completed a development program focused on structured communication, digital fluency, leadership, and agile ways of working.
+`Python` `JavaScript` `HTML` `Jupyter Notebook`
 
-## Selected projects
+---
 
-- **[Voice Todo PWA](https://github.com/immuneeb64/voice-todo-pwa)** — Voice-controlled task management. [Live demo](https://voice-todo-pwa.vercel.app)
-- **[Fake News Detection](https://github.com/immuneeb64/Fake-News-Detection-Project)** — News classification with a [Hugging Face demo](https://huggingface.co/spaces/immuneeb64/Fake-News-Detection).
-- **[AI Maze Runner](https://github.com/immuneeb64/AI-Maze-Runner)** — AI search and maze-solving project.
-- **[NLP Project](https://github.com/immuneeb64/NLP_Project)** — Natural language processing experiments.
-
-## Technical focus
-
-`Python` `PyTorch` `TensorFlow` `Flask` `SQL` `REST APIs` `LLMs` `RAG` `Computer Vision` `Software Quality Assurance`
-
-## Education & credentials
-
-- **B.S. Computer Science** — HITEC University Taxila · 2022–2026
-- **watsonx Assistant Technical Sales — Intermediate**
-- **Teamwork Essentials: Stand Out as a Valuable Team Member**
-- **McKinsey.org Forward Program**
+<div align="center">
+  <sub>More projects and code on <a href="https://github.com/immuneeb64">GitHub</a>.</sub>
+</div>
